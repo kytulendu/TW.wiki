@@ -62,8 +62,10 @@ CU Release = Released by Chulalongkorn University.
 ###CWW77 Beta 2
 April 09 1995
 
-CWW.EXE		3.10.5.0
-CWWPRINT.EXE	3.10.3
+|  File name   |  Version |
+|:------------:|:--------:|
+| CWW.EXE      | 3.10.5.0 |
+| CWWPRINT.EXE | 3.10.3   |
 
 1. Recognize more TrueType Thai fonts, including the DBTHAI and DBTHAIX
    (ftp://ftp.cs.washington.edu/pub/thaisys/BBS/tttfont.zip)
@@ -76,23 +78,26 @@ CWWPRINT.EXE	3.10.3
 ###CWW77 Release
 Jun 22 1995
 
-CWW.EXE		3.10.7.1
-CWWPRINT.EXE	3.10.7.1
+|   File name  |  Version |
+|:------------:|:--------:|
+| CWW.EXE      | 3.10.7.1 |
+| CWWPRINT.EXE | 3.10.7.1 |
 
 1. Recognize network printer.
 2. Print page number in Thai or Arabic
 
 ###CWW78 Beta 1
-??? ?? 1996?
+1996?
 
 ##CU-Writer for Windows with Electronic Mail Extension
 พัฒนามาจาก CU-Writer for Windows (CWW77) โดย ทิฆัมพร อุ่นเธียรนันท์
 
 ###CWW77 E1.1
-
-CWW.EXE		3.10.9.0	1998 02 26
-CWWPRINT.EXE	3.10.5.0	1995 01 01
-CWWMAIL.EXE	3.10.1.0	1998 02 24
+|  File name   |  Version |    Date    |
+|:------------:|:--------:|:----------:|
+| CWW.EXE      | 3.10.9.0 | 1998 02 26 |
+| CWWPRINT.EXE | 3.10.5.0 | 1995 01 01 |
+| CWWMAIL.EXE  | 3.10.1.0 | 1998 02 24 |
 
 ได้คงความสามารถเดิมของ CWW77 ไว้ทุกประการ  และเพิ่มความสามารถ
 ในการรับและส่งจดหมายอิเล็กทรอนิกส์เข้าไปดังนี้
@@ -141,9 +146,11 @@ CWWMAIL.EXE	3.10.1.0	1998 02 24
 
 ###CWW77 E1.2
 
-CWW.EXE		3.10.9.4	1998 06 09
-CWWPRINT.EXE	3.10.7.2	1998 03 30
-CWWMAIL.EXE	3.10.4.0	1998 06 10
+|  File name   |  Version |    Date    |
+|:------------:|:--------:|:----------:|
+| CWW.EXE      | 3.10.9.4 | 1998 06 09 |
+| CWWPRINT.EXE | 3.10.7.2 | 1998 03 30 |
+| CWWMAIL.EXE  | 3.10.4.0 | 1998 06 10 |
 
 1. ยกเลิกลำดับขั้นตอนในการเก็บร่างของจดหมาย
 2. แก้ไข bug ที่พบ
