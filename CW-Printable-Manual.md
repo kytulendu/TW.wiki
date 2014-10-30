@@ -9,4 +9,4 @@ List of printable manual that include with CU-Writer distributions that I can fi
 * CU-Writer 1.52 manual
 * CU-Writer 1.6 manual
 
-Download all manual [Here](https://drive.google.com/file/d/0B0EZlcQoXgS1Mk8wRWhDVW5ycG8/view?usp=sharing).
+Download all manual [Here](http://goo.gl/4wNwx9).
