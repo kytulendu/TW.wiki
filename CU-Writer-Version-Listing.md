@@ -40,6 +40,9 @@ Available = Available for download.
 | Dec   |  14  | 1993 | 15:04:40 |   1.6   |    Yes    | CU Release, แก้ใขบักในจุดของแป้นพิมพ์แบบปัตตโชติ และแก้ไขไดเรกทอรีที่มีปัญหาให้ดีขึ้น |
 
 ##CU-Print
+All version support printer
+* EPSON EX 800, FX 80, FX 100, FX 800, FX 850, FX 1050, LQ 500, LQ 800, LQ 1050, LQ 1500, LQ 2500, LX 80, LX 800
+* NEC P5, P7, P9 XL, P2200
 
 | Month | Date | Year |   Time   | Version | Available | Comment |
 |:-----:|:----:|:----:|:--------:|:------- |:---------:|:------- |
@@ -48,15 +51,14 @@ Available = Available for download.
 | Jun   |  12  | 1991 | 18:03:34 |   1.52  |    Yes    | CU Release, CU-Writer 1.52 |
 | Jul   |  17  | 1991 | 22:41:55 |   1.52  |    Yes    | CU Release, CU-Writer 1.53 |
 | Aug   |  12  | 1992 | 09:54:54 |   1.52  |    No     | CU Release |
-| Aug   |  18  | 1993 | 14:46:19 |   1.6   |    Yes    | CU Release, CU-Writer 1.6 |
+| Aug   |  18  | 1993 | 14:46:19 |   1.6   |    Yes    | CU Release, เครื่องพิมพ์ OLYMPIA, OKI LASER PRINTER, CU-Writer 1.6 |
 
 ##Laser Print
-
 | Month | Date | Year |   Time   | Version | Available | Comment |
 |:-----:|:----:|:----:|:--------:|:------- |:---------:|:------- |
 | Feb   |  12  | 1990 | 23:52:57 |   1.0   |    Yes    | CU Release, รุ่นทดสอบ พัฒนามาจาก CU-PRINT 1.41 ใช้กับเครื่องพิมพ์ HP LASER Compatible |
-| Jun   |  19  | 1991 | 04:17:27 |   1.41  |    Yes    | CU-PRINT 1.41 ใช้กับเครื่องพิมพ์ HP LASER, CANNON BJ-10, CU-Writer 1.6 |
-| Jul   |      | 1991 |          |   1.41  |    No     | CU-PRINT 1.41 ใช้กับเครื่องพิมพ์ HP LASER Compatible สามารถพิมพ์ขนาด 10 และ 12 ตัวอักษรต่อนิ้วได้ |
+| Jun   |  19  | 1991 | 04:17:27 |   1.41  |    Yes    | CU Release, CU-PRINT 1.41, ใช้กับเครื่องพิมพ์ HP LASER, CANON BJ-10, CU-Writer 1.6 |
+| Jul   |      | 1991 |          |   1.41  |    No     | CU-PRINT 1.41, ใช้กับเครื่องพิมพ์ HP LASER Compatible สามารถพิมพ์ขนาด 10 และ 12 ตัวอักษรต่อนิ้วได้ |
 
 ##CU-Writer for Windows (จุฬาจารึก)
 พัฒนามาจาก CU-Writer 1.52
