@@ -40,25 +40,22 @@ Available = Available for download.
 | Dec   |  14  | 1993 | 15:04:40 |   1.6   |    Yes    | CU Release, แก้ใขบักในจุดของแป้นพิมพ์แบบปัตตโชติ และแก้ไขไดเรกทอรีที่มีปัญหาให้ดีขึ้น |
 
 ##CU-Print
-All version support printer
+All version support printer, except version Feb 12 1990, can only support HP LASER Compatible.
 * EPSON EX 800, FX 80, FX 100, FX 800, FX 850, FX 1050, LQ 500, LQ 800, LQ 1050, LQ 1500, LQ 2500, LX 80, LX 800
 * NEC P5, P7, P9 XL, P2200
 
 | Month | Date | Year |   Time   | Version | Available | Comment |
 |:-----:|:----:|:----:|:--------:|:------- |:---------:|:------- |
 | Nov   |  07  | 1989 | 01:23:58 |   1.4   |    Yes    | รุ่นทดสอบ ดัดแปลงให้ NEC-9801 โดย วิวัฒน์ วงศ์วราวิภัทร์, CU-Writer 1.4 [PC98] |
+| Feb   |  12  | 1990 | 23:52:57 |   1.0   |    Yes    | CU Release, รุ่นทดสอบ พัฒนามาจาก CU-PRINT 1.41 ใช้กับเครื่องพิมพ์ HP LASER Compatible, ไม่ได้รวมอยู่ใน CU-Writer รุ่นใดๆ |
 | Jun   |  25  | 1990 | 21:39:18 |   1.41  |    Yes    | CU Release, CU-Writer 1.41 |
-| Jun   |  12  | 1991 | 18:03:34 |   1.52  |    Yes    | CU Release, CU-Writer 1.52 |
-| Jul   |  17  | 1991 | 22:41:55 |   1.52  |    Yes    | CU Release, CU-Writer 1.53 |
-| Aug   |  12  | 1992 | 09:54:54 |   1.52  |    No     | CU Release |
-| Aug   |  18  | 1993 | 14:46:19 |   1.6   |    Yes    | CU Release, เครื่องพิมพ์ OLYMPIA, OKI LASER PRINTER, CU-Writer 1.6 |
-
-##Laser Print
-| Month | Date | Year |   Time   | Version | Available | Comment |
-|:-----:|:----:|:----:|:--------:|:------- |:---------:|:------- |
-| Feb   |  12  | 1990 | 23:52:57 |   1.0   |    Yes    | CU Release, รุ่นทดสอบ พัฒนามาจาก CU-PRINT 1.41 ใช้กับเครื่องพิมพ์ HP LASER Compatible |
-| Jun   |  19  | 1991 | 04:17:27 |   1.41  |    Yes    | CU Release, CU-PRINT 1.41, ใช้กับเครื่องพิมพ์ HP LASER, CANON BJ-10, CU-Writer 1.6 |
+| Mar   |  11  | 1991 | 11:00:12 |   1.43  |    No     | CU Release, รองรับเครื่องพิมพ์ OKI LASER PRINTER |
+| Jun   |  12  | 1991 | 18:03:34 |   1.52  |    Yes    | CU Release, รองรับเครื่องพิมพ์ OLYMPIA, OKI LASER PRINTER, CU-Writer 1.52 |
+| Jun   |  19  | 1991 | 04:17:27 |   1.41  |    Yes    | CU Release, CU-PRINT 1.41, รองรับเครื่องพิมพ์ HP LASER, CANON BJ-10, CU-Writer 1.6 |
 | Jul   |      | 1991 |          |   1.41  |    No     | CU-PRINT 1.41, ใช้กับเครื่องพิมพ์ HP LASER Compatible สามารถพิมพ์ขนาด 10 และ 12 ตัวอักษรต่อนิ้วได้ |
+| Jul   |  17  | 1991 | 22:41:55 |   1.52  |    Yes    | CU Release, รองรับเครื่องพิมพ์ OLYMPIA, OKI LASER PRINTER, CU-Writer 1.53 |
+| Aug   |  12  | 1992 | 09:54:54 |   1.52  |    No     | CU Release |
+| Aug   |  18  | 1993 | 14:46:19 |   1.6   |    Yes    | CU Release, รองรับเครื่องพิมพ์ OLYMPIA, OKI LASER PRINTER, CU-Writer 1.6 |
 
 ##CU-Writer for Windows (จุฬาจารึก)
 พัฒนามาจาก CU-Writer 1.52
@@ -165,3 +162,9 @@ Available
 
 1. ยกเลิกลำดับขั้นตอนในการเก็บร่างของจดหมาย
 2. แก้ไข bug ที่พบ
+
+##Reference
+* เดือน สินธุพันธ์ประทุม, สำนวน หิรัญวงษ์. CU Writer : ศึกษาด้วยตนเอง เวอร์ชัน 1.52 และ 1.6. พิมพ์ครั้งที่ 2. กรุงเทพฯ : โรงพิมพ์จุฬาลงกรณ์มหาวิทยาลัย, 2536.
+* ส.อ.บุญเรือน คงเขียว. คู่มือการใช้งาน CU Writer เวอร์ชั่น 1.52 และ 1.6. ซีเอ็ดยูเคชั่น, 2537. ISBN 974-510-276-8
+* [CU-Writer](http://www.cp.eng.chula.ac.th/~pizzanu/temp/cuwriter.pdf)
+* เอกสาร และคู่มือที่มาพร้อมกับโปรแกรม CU-Writer.
