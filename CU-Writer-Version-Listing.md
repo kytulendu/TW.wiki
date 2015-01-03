@@ -167,4 +167,5 @@ Available
 * เดือน สินธุพันธ์ประทุม, สำนวน หิรัญวงษ์. CU Writer : ศึกษาด้วยตนเอง เวอร์ชัน 1.52 และ 1.6. พิมพ์ครั้งที่ 2. กรุงเทพฯ : โรงพิมพ์จุฬาลงกรณ์มหาวิทยาลัย, 2536.
 * ส.อ.บุญเรือน คงเขียว. คู่มือการใช้งาน CU Writer เวอร์ชั่น 1.52 และ 1.6. ซีเอ็ดยูเคชั่น, 2537. ISBN 974-510-276-8
 * [CU-Writer](http://www.cp.eng.chula.ac.th/~pizzanu/temp/cuwriter.pdf)
-* เอกสาร และคู่มือที่มาพร้อมกับโปรแกรม CU-Writer.
+* [Wikipedia](http://th.wikipedia.org/wiki/%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%B9%E0%B9%84%E0%B8%A3%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C)
+* [เอกสาร และคู่มือที่มาพร้อมกับโปรแกรม CU-Writer](https://github.com/kytulendu/TW/wiki/CW-Printable-Manual)
