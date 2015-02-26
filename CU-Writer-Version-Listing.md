@@ -51,9 +51,9 @@ All version support printer, except version Feb 12 1990, can only support HP LAS
 | Jun   |  25  | 1990 | 21:39:18 |   1.41  |    Yes    | CU Release, CU-Writer 1.41 |
 | Mar   |  11  | 1991 | 11:00:12 |   1.43  |    No     | CU Release, รองรับเครื่องพิมพ์ OKI LASER PRINTER |
 | Jun   |  12  | 1991 | 18:03:34 |   1.52  |    Yes    | CU Release, รองรับเครื่องพิมพ์ OLYMPIA, OKI LASER PRINTER, CU-Writer 1.52 |
-| Jun   |  19  | 1991 | 04:17:27 |   1.41  |    Yes    | CU Release, CU-PRINT 1.41, รองรับเครื่องพิมพ์ HP LASER, CANON BJ-10, CU-Writer 1.6 |
+| Jun   |  19  | 1991 | 04:17:27 |   1.41  |    Yes    | CU Release, รองรับเครื่องพิมพ์ HP LASER, CANON BJ-10, CU-Writer 1.6 |
 | Jul   |      | 1991 |          |   1.41  |    No     | CU-PRINT 1.41, ใช้กับเครื่องพิมพ์ HP LASER Compatible สามารถพิมพ์ขนาด 10 และ 12 ตัวอักษรต่อนิ้วได้ |
-| Jul   |  17  | 1991 | 22:41:55 |   1.52  |    Yes    | CU Release, รองรับเครื่องพิมพ์ OLYMPIA, OKI LASER PRINTER, CU-Writer 1.53 |
+| Jul   |  17  | 1991 | 22:41:55 |   1.52  |    Yes    | CU Release, รองรับเครื่องพิมพ์ OLYMPIA, OKI LASER PRINTER, CU-Writer 1.52 Jun 26 1991, CU-Writer 1.53 |
 | Aug   |  12  | 1992 | 09:54:54 |   1.52  |    No     | CU Release |
 | Aug   |  18  | 1993 | 14:46:19 |   1.6   |    Yes    | CU Release, รองรับเครื่องพิมพ์ OLYMPIA, OKI LASER PRINTER, CU-Writer 1.6 |
 
