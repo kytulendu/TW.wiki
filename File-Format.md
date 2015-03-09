@@ -1,12 +1,10 @@
-CU-Writer File Format
-=====================
+#CU-Writer File Format
 
 Todo: may do CWW77 format, RW, RAMA, iRC Standard Word, etc.
 
 Use both KU and TIS-620 for character encoding, look like WordStar file format.
 
-Control Code
-------------
+##Control Code
         
 | Hex | ASCII Char |       Key      |            Meaning            |
 |:---:|:----------:|:--------------:|:----------------------------- |
@@ -22,8 +20,7 @@ Control Code
 | 1B  |            |                | Unknown, at begin of line (CW16N22) |
 | 8D  |            |                | Soft Carriage Return (inserted, followed by newline CR+LF (0D 0A), to mark soft line break at word-wrap) |
 
-Table code
-----------
+###Table code
 
 The character in hex use to create table below.
 
@@ -35,8 +32,7 @@ The character in hex use to create table below.
 
 ![Table](http://i.imgur.com/51lXt3j.png)
 
-Dot Command
------------
+###Dot Command
 
 These commands are intended to be on a line by themselves, and started with the dot (.).
 This meant that regular text lines couldn't start with dots. 
@@ -58,8 +54,7 @@ Todo: Math dot command
     .SK					Mark end of mailmerge, at end of letter
     .CW n				Character per inch, default 10 : 5, 12, 15, 20, 10
 
-Option
-------
+###Option
 
 At end of file, 111 byte, CU-Writer version 1.5 or newer.
 
